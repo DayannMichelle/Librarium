@@ -3,7 +3,7 @@
 Aplicación web desarrollada en **PHP**, **HTML5**, **CSS3** y **SQLite (PDO)** para automatizar la administración del catálogo bibliográfico, el registro de usuarios y el control de préstamos y devoluciones en bibliotecas escolares.
 
 🌐 **Aplicación web en vivo (Microsoft Azure):**  
-👉 [https://azurewebsites.net](https://azurewebsites.net)
+👉 [[https://azurewebsites.net](https://azurewebsites.net)](https://dayannacaldon-fabzfqb8hqhed6f2.brazilsouth-01.azurewebsites.net/)
 
 ---
 
