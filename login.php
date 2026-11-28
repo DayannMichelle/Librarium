@@ -3,7 +3,8 @@
   session_start();
 
   if (isset($_SESSION['user_id'])) {
-    header('Location: /proyecto.php/login.php');
+    header('Location: inicio.php');
+    exit;
   }
   require 'database.php';
 
@@ -15,9 +16,10 @@
 
     $message = '';
 
-    if (count($results) > 0 && password_verify($_POST['password'], $results['password'])) {
+    if ($results && password_verify($_POST['password'], $results['password'])) {
       $_SESSION['user_id'] = $results['id'];
-      header("Location: /proyecto.php/inicio.php");
+      header("Location: inicio.php");
+      exit;
     } else {
       $message = 'La contraseña o el correo son incorrectos';
     }
