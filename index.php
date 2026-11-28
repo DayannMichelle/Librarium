@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lectorium: Descubre y disfruta de una amplia colección de libros.">
+    <meta name="description" content="BILU: Descubre y disfruta de una amplia colección de libros.">
     <title>Lectorium</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -19,7 +19,7 @@
 <section class="index"
 
 style="background-image: url('assets/img/fondo.jpeg'); height: 60%; background-size: cover; background-position: center;">
-    <h1>Bienvenido a Lectorium</h1>
+    <h1>Bienvenido a BILU</h1>
     <p>Descubre y disfruta de una amplia colección de servicios disponibles para ti.</p>
     <a href="catalogo.php" class="bto">Explorar Libros</a>
 
@@ -46,7 +46,7 @@ style="background-image: url('assets/img/fondo.jpeg'); height: 60%; background-s
 
 <footer>
     <nav>
-    <p>&copy; 2024 Lectorium. Todos los derechos reservados.</p>
+    <p>&copy; 2024 BILU Todos los derechos reservados.</p>
     </nav>
 </footer>
 </body>
